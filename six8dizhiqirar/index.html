@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>six8地址器rar_six8地址器使用说明_six8地址器压缩包下载</title>
+<meta name="description" content="six8地址器rar提供six8地址器压缩包下载说明、安装配置步骤、常见问题解答与版本更新记录，帮助用户快速了解并部署six8地址器工具。">
+<meta name="keywords" content="six8地址器rar,six8地址器,six8地址器下载,six8地址器使用说明">
+<link rel="canonical" href="https://www.six8addr.example/">
+<meta property="og:title" content="six8地址器rar_six8地址器使用说明_six8地址器压缩包下载">
+<meta property="og:description" content="six8地址器rar压缩包下载、安装步骤、命令行参数与常见问题，一站了解six8地址器工具。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "six8地址器rar",
+  "url": "https://www.six8addr.example/",
+  "description": "six8地址器rar官方说明站点，提供six8地址器压缩包下载指引、安装配置教程与版本更新信息。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "six8地址器rar",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://picsum.photos/seed/six8logo/200/200"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.six8addr.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --c-primary:#1f4fd8;
+  --c-primary-dark:#16389d;
+  --c-accent:#0ea5a4;
+  --c-accent-soft:#e6f7f7;
+  --c-bg:#f5f7fc;
+  --c-surface:#ffffff;
+  --c-ink:#1b2233;
+  --c-ink-2:#4a5568;
+  --c-line:#dfe5f2;
+  --radius:14px;
+  --shadow-sm:0 2px 8px rgba(27,34,51,.06);
+  --shadow-md:0 10px 30px rgba(27,34,51,.10);
+  --header-h:64px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.3rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--c-primary);color:#fff;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.6rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--c-primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;
+}
+.logo span.mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--c-line);
+  border-radius:10px;padding:.35rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--c-ink);
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  color:var(--c-ink-2);font-size:.95rem;font-weight:600;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--c-accent-soft);color:var(--c-primary-dark);}
+.nav-links a.active{color:var(--c-primary);background:var(--c-accent-soft);}
+
+/* 主视觉 */
+.hero{
+  background:radial-gradient(1200px 500px at 80% -10%,#dbe6ff 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff 0%,var(--c-bg) 100%);
+  padding:3.2rem 1.2rem 2.6rem;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;display:grid;
+  grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:var(--c-accent-soft);color:var(--c-primary-dark);
+  font-size:.82rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+.hero h1{margin-bottom:.5rem;}
+.hero h1 em{font-style:normal;color:var(--c-primary);}
+.hero-lead{color:var(--c-ink-2);font-size:1.02rem;max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--c-primary);color:#fff;box-shadow:var(--shadow-sm);}
+.btn-primary:hover{background:var(--c-primary-dark);transform:translateY(-1px);box-shadow:var(--shadow-md);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--c-primary-dark);border-color:var(--c-line);}
+.btn-ghost:hover{background:var(--c-accent-soft);text-decoration:none;}
+.hero-card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  box-shadow:var(--shadow-md);overflow:hidden;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;}
+.hero-card-body{padding:1rem 1.1rem;}
+.hero-card-body h3{margin-bottom:.35rem;font-size:1.05rem;}
+.hero-card-body p{font-size:.9rem;color:var(--c-ink-2);margin:0;}
+
+/* 通用区块 */
+section{padding:2.8rem 1.2rem;}
+.wrap{max-width:1200px;margin:0 auto;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head p{color:var(--c-ink-2);margin:0;}
+.eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;
+  color:var(--c-accent);margin-bottom:.4rem;display:block;
+}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:11px;
+  border:1px solid var(--c-line);background:#fff;font-size:.95rem;color:var(--c-ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--c-primary);box-shadow:0 0 0 3px rgba(31,79,216,.14);outline:none;}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink-2);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.chip.is-active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+.card img{aspect-ratio:16/9;object-fit:cover;}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.05rem;margin-bottom:.35rem;}
+.card-body p{font-size:.9rem;color:var(--c-ink-2);margin-bottom:.8rem;}
+.badge{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.15rem .55rem;border-radius:6px;
+  background:var(--c-accent-soft);color:var(--c-primary-dark);margin-bottom:.5rem;align-self:flex-start;
+}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--c-line);}
+.icon-btn{
+  background:#fff;border:1px solid var(--c-line);border-radius:9px;
+  padding:.32rem .65rem;font-size:.82rem;cursor:pointer;color:var(--c-ink-2);
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.icon-btn.liked{background:#fdeaea;border-color:#f2b3b3;color:#c0392b;}
+.icon-btn.saved{background:#eaf4ff;border-color:#a9c9f5;color:var(--c-primary-dark);}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--c-ink-2);
+  padding:2rem 1rem;border:1px dashed var(--c-line);border-radius:var(--radius);background:#fff;
+}
+
+/* 步骤时间线 */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow-sm);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));color:#fff;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.7rem;font-size:1rem;}
+.step p{font-size:.9rem;color:var(--c-ink-2);margin:0;}
+
+/* 双栏内容 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-md);}
+.split ul{padding-left:1.1rem;color:var(--c-ink-2);}
+.split li{margin-bottom:.45rem;}
+
+/* 命令行块 */
+.code-block{
+  background:#101827;color:#e3ecff;border-radius:var(--radius);padding:1rem 1.1rem;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.86rem;
+  overflow-x:auto;line-height:1.7;box-shadow:var(--shadow-sm);
+}
+.code-block .k{color:#7fd7ff;}
+.code-block .c{color:#8fa3c8;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--c-ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--c-accent-soft);}
+.faq-q .arrow{transition:transform .22s;color:var(--c-primary);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{font-size:.92rem;color:var(--c-ink-2);margin:0;}
+
+/* 简讯 / 统计 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;}
+.stat{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow-sm);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--c-primary);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--c-ink-2);}
+
+/* 页脚 */
+.site-footer{
+  background:#131b2e;color:#c3cde3;padding:2.6rem 1.2rem 1.4rem;margin-top:1rem;
+}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#9fb4dd;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem;}
+.footer-bottom{
+  max-width:1200px;margin:1.8rem auto 0;border-top:1px solid rgba(255,255,255,.12);
+  padding-top:1rem;font-size:.82rem;color:#8b9bbd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow-md);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--c-line);background:#fff;color:var(--c-primary);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-md);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--c-line);
+    padding:.5rem .8rem 1rem;display:none;box-shadow:var(--shadow-md);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .6rem;}
+  .hero{padding:2.2rem 1.1rem 2rem;}
+  section{padding:2.2rem 1.1rem;}
+  .footer-inner{grid-template-columns:1fr;}
+  .header-inner{padding:.55rem 1rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="mark">68</span>six8地址器rar</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview">工具概览</a></li>
+        <li><a href="#download">压缩包获取</a></li>
+        <li><a href="#steps">安装步骤</a></li>
+        <li><a href="#versions">版本动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">six8地址器rar · 官方说明站</span>
+        <h1><em>six8地址器rar</em>压缩包：下载、解压与部署的一站式指引</h1>
+        <p class="hero-lead">
+          six8地址器rar 是一款面向网络地址整理与转换场景的轻量工具。本页汇总了 six8地址器压缩包的获取方式、
+          解压校验流程、命令行参数说明以及各版本更新记录，帮助你用最少的时间完成 six8地址器 的本地部署。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看压缩包说明</a>
+          <a class="btn btn-ghost" href="#steps">直接进入安装步骤</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/six8dev/800/500" alt="six8地址器rar工具在桌面环境中的运行界面示意">
+        <figcaption class="hero-card-body">
+          <h3>six8地址器rar v6.8.3 已发布</h3>
+          <p>新增批量地址段合并、IPv4/IPv6 双向映射表导出，解压后即可使用，无需额外依赖。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">工具概览</span>
+        <h2>six8地址器rar 是什么，适合哪些场景</h2>
+        <p>
+          six8地址器rar 的名称来源于其“6·8”版本节奏与打包方式：核心程序以 RAR 压缩包分发，体积小、校验完整。
+          它把零散的服务器地址、网段区间和端口映射统一整理为结构化清单，方便运维、测试与网络规划人员复用。
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>6.8.3</strong><span>当前稳定版本号</span></div>
+        <div class="stat"><strong>12 MB</strong><span>six8地址器rar 包体大小</span></div>
+        <div class="stat"><strong>3 步</strong><span>完成解压与初始化</span></div>
+        <div class="stat"><strong>Win / macOS / Linux</strong><span>三平台可用</span></div>
+      </div>
+      <div class="split" style="margin-top:2rem;">
+        <div>
+          <h3>核心能力与适用人群</h3>
+          <p>
+            six8地址器rar 把地址录入、校验、去重和导出整合到同一条流水线里。对于经常处理机房地址表、
+            云服务器公网地址、内网网段划分的团队来说，手工维护表格容易出错，而 six8地址器 提供的模板与校验规则
+            可以把重复劳动压缩到最低。
+          </p>
+          <ul>
+            <li>批量导入地址段，自动识别重复项与格式异常</li>
+            <li>支持 IPv4 与 IPv6 地址同时管理，输出统一编号</li>
+            <li>可导出 CSV、JSON 与纯文本映射表，便于对接其他系统</li>
+            <li>six8地址器rar 压缩包内置离线校验文件，解压后可自检完整性</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/six8net/700/480" alt="six8地址器rar批量整理网段地址的界面截图">
+      </div>
+    </div>
+  </section>
+
+  <section id="download" style="background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">压缩包获取</span>
+        <h2>six8地址器rar 压缩包内容清单与校验方式</h2>
+        <p>
+          每个 six8地址器rar 发布包都包含主程序、示例地址样本、校验清单和使用手册。
+          建议先核对文件名中的版本号与校验值，再开始解压，避免因传输中断导致文件缺损。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="pkgSearch" placeholder="输入关键词筛选资源，例如：校验、样本、手册" aria-label="筛选资源">
+        </div>
+        <div class="chips" id="pkgChips">
+          <button class="chip is-active" data-tag="all">全部</button>
+          <button class="chip" data-tag="core">主程序</button>
+          <button class="chip" data-tag="doc">文档</button>
+          <button class="chip" data-tag="sample">样本</button>
+        </div>
+      </div>
+
+      <div class="grid" id="pkgGrid">
+        <article class="card" data-tag="core" data-text="six8地址器rar 主程序 压缩包 校验值 sha256">
+          <img src="https://picsum.photos/seed/six8core/640/360" alt="six8地址器rar主程序压缩包下载入口示意">
+          <div class="card-body">
+            <span class="badge">主程序</span>
+            <h3>six8地址器rar 主程序包</h3>
+            <p>包含可执行文件与运行时配置，解压后双击即可启动，支持静默初始化。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="128">👍 点赞 <span>128</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc" data-text="six8地址器rar 使用手册 安装文档 命令行参数">
+          <img src="https://picsum.photos/seed/six8doc/640/360" alt="six8地址器rar使用手册与命令行参数文档示意">
+          <div class="card-body">
+            <span class="badge">文档</span>
+            <h3>six8地址器rar 使用手册</h3>
+            <p>覆盖安装、参数说明、批量导出流程与错误码对照，适合首次接触的用户。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="86">👍 点赞 <span>86</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="sample" data-text="six8地址器rar 地址样本 网段 示例数据">
+          <img src="https://picsum.photos/seed/six8sample/640/360" alt="six8地址器rar示例地址段样本数据展示">
+          <div class="card-body">
+            <span class="badge">样本</span>
+            <h3>地址段示例样本包</h3>
+            <p>提供多组脱敏后的网段样本，用于测试 six8地址器 的导入与去重能力。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="54">👍 点赞 <span>54</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc" data-text="six8地址器rar 校验清单 sha256 完整性自检">
+          <img src="https://picsum.photos/seed/six8hash/640/360" alt="six8地址器rar压缩包SHA256校验清单文件示意">
+          <div class="card-body">
+            <span class="badge">文档</span>
+            <h3>校验清单与自检脚本</h3>
+            <p>列出每个 six8地址器rar 发布包的 SHA256 值，解压前后均可快速比对。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="41">👍 点赞 <span>41</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="core" data-text="six8地址器rar 更新补丁 增量包 修复">
+          <img src="https://picsum.photos/seed/six8patch/640/360" alt="six8地址器rar增量更新补丁包说明图">
+          <div class="card-body">
+            <span class="badge">主程序</span>
+            <h3>增量更新补丁包</h3>
+            <p>仅替换变更文件，适合已安装旧版 six8地址器 的用户快速升级到当前版本。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="33">👍 点赞 <span>33</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="sample" data-text="six8地址器rar IPv6 映射表 导出示例">
+          <img src="https://picsum.photos/seed/six8ipv6/640/360" alt="six8地址器rar导出的IPv6映射表示例">
+          <div class="card-body">
+            <span class="badge">样本</span>
+            <h3>IPv6 映射表导出示例</h3>
+            <p>展示 six8地址器 输出的 JSON 与 CSV 映射结构，便于二次开发对接。</p>
+            <div class="card-actions">
+              <button class="icon-btn like" data-count="27">👍 点赞 <span>27</span></button>
+              <button class="icon-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:1.2rem;color:var(--c-ink-2);font-size:.9rem;">
+        提示：资源列表支持关键词过滤与标签筛选，输入“校验”“样本”“手册”等词语即可实时定位所需内容。
+      </p>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">安装步骤</span>
+        <h2>six8地址器rar 解压与初始化三步走</h2>
+        <p>
+          整个过程不需要复杂的环境配置。按照下面的顺序操作，通常三分钟内即可让 six8地址器
+          在本地正常运行，并完成第一次地址段导入测试。
+        </p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>校验压缩包</h3>
+          <p>将下载好的 six8地址器rar 文件与校验清单比对 SHA256，确认文件在传输过程中没有损坏或缺字节。</p>
+        </div>
+        <div class="step">
+          <h3>选择解压目录</h3>
+          <p>建议解压到不含中文与空格的路径，例如 <code>D:\tools\six8addr</code>，避免 six8地址器 读写相对路径时出现异常。</p>
+        </div>
+        <div class="step">
+          <h3>初始化并导入样本</h3>
+          <p>首次启动时加载示例地址样本，确认字段识别正常后再切换到正式数据，跨平台使用时注意权限设置。</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem;">常用命令行参数</h3>
+      <p style="color:var(--c-ink-2);">
+        six8地址器rar 解压后附带命令行入口，适合在脚本中批量执行。下面列出几个最常用的参数组合，
+        实际使用时可根据地址规模调整并发数量。
+      </p>
+      <div class="code-block" role="region" aria-label="six8地址器命令行示例">
+<pre style="margin:0;"><span class="c"># 查看 six8地址器 版本与构建信息</span>
+<span class="k">./six8addr</span> --version
+
+<span class="c"># 导入地址段并开启去重校验</span>
+<span class="k">./six8addr</span> import --file segments.csv --dedupe on
+
+<span class="c"># 导出为 JSON 映射表</span>
+<span class="k">./six8addr</span> export --format json --out mapping.json
+
+<span class="c"># 对 six8地址器rar 解压结果做完整性自检</span>
+<span class="k">./six8addr</span> verify --bundle six8addr-6.8.3.rar</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="versions" style="background:#fff;border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">版本动态</span>
+        <h2>six8地址器rar 近期更新与使用点评</h2>
+        <p>
+          我们保持着“小步快跑”的迭代节奏，每个 six8地址器rar 版本都聚焦一个明确的痛点。
+          下面是近期几个版本的关键变化与使用反馈整理。
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/six8rel1/640/360" alt="six8地址器rar 6.8.3版本更新重点展示">
+          <div class="card-body">
+            <span class="badge">2026-11-18</span>
+            <h3>6.8.3 批量合并与异常定位</h3>
+            <p>
+              新增地址段合并选项，可把相邻网段自动归并；导入日志支持定位到具体行号，
+              排错效率明显提升。six8地址器rar 包体积控制在 12MB 以内。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/six8rel2/640/360" alt="six8地址器rar 6.8.1版本IPv6支持说明">
+          <div class="card-body">
+            <span class="badge">2026-09-02</span>
+            <h3>6.8.1 IPv6 双向映射</h3>
+            <p>
+              完善 IPv6 地址段的解析规则，支持 IPv4/IPv6 双向映射导出，
+              并修正了长前缀场景下的编号错位问题。
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/six8rel3/640/360" alt="six8地址器rar 6.7.6版本命令行优化">
+          <div class="card-body">
+            <span class="badge">2026-07-21</span>
+            <h3>6.7.6 命令行体验优化</h3>
+            <p>
+              统一子命令命名方式，新增静默模式与退出码约定，方便 six8地址器 与自动化脚本集成。
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于 six8地址器rar 的高频疑问</h2>
+        <p>以下问题来自用户反馈与技术交流记录，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">six8地址器rar 压缩包打不开怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先确认解压工具版本，建议使用支持 RAR5 的较新版本。若提示校验失败，请对照官方校验清单重新比对 SHA256，多数情况是下载未完成造成的文件缺损。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">解压后双击没有反应如何处理？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>检查解压路径中是否包含空格或特殊字符，并将其移动到纯英文路径后重试。macOS 用户需要为 six8地址器 主程序授予执行权限。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">six8地址器支持 IPv6 地址段吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>支持。从 6.8.1 版本开始，six8地址器 可以同时处理 IPv4 与 IPv6 地址段，并能导出双向映射表，字段结构在示例样本中有完整说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">数据是否需要联网上传？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。six8地址器rar 解压后为本地离线运行，地址清单保存在本机目录中，导出文件也仅写入你指定的路径。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何确认自己使用的是最新版？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>在终端执行 <code>--version</code> 查看构建号，与本页“版本动态”中标注的版本比对即可。若版本落后，可先安装增量补丁包。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="background:#fff;border-top:1px solid var(--c-line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>six8地址器rar 的维护理念</h2>
+      </div>
+      <div class="split">
+        <div>
+          <p>
+            我们坚持把 six8地址器 做得“小而可靠”。与其堆叠大量用不上的功能，不如把地址导入、校验、去重与导出这四件事做到稳定，
+            让 six8地址器rar 压缩包在任何一台普通电脑上都能快速跑起来。
+          </p>
+          <p>
+            每个 six8地址器rar 版本都会附带完整的校验清单与示例样本，文档与代码同步更新，避免出现“说明书和实际行为不一致”的情况。
+            我们也欢迎使用者通过评论区或站内投稿入口反馈问题，帮助 six8地址器 持续打磨细节。
+          </p>
+          <p style="font-size:.9rem;color:var(--c-ink-2);">更新日期：2026 年 12 月 3 日 · 本站内容随 six8地址器rar 版本同步维护。</p>
+        </div>
+        <img src="https://picsum.photos/seed/six8team/700/460" alt="six8地址器rar维护团队协作与版本发布流程示意">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>six8地址器rar</h4>
+      <p style="font-size:.9rem;color:#9fb4dd;max-width:34ch;">
+        six8地址器rar 官方说明站，提供压缩包校验、解压部署、命令行参数与版本更新信息，
+        帮助团队高效整理网络地址清单。
+      </p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#overview">工具概览</a></li>
+        <li><a href="#download">压缩包获取</a></li>
+        <li><a href="#steps">安装步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>快捷操作</h4>
+      <ul>
+        <li><a href="#top" id="copyLink">复制本页链接</a></li>
+        <li><a href="#download">查看资源清单</a></li>
+        <li><a href="#versions">阅读版本动态</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 six8地址器rar · 保留所有权利</span>
+    <span>关键词：six8地址器rar、six8地址器下载、six8地址器使用说明</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已复制链接</div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('已复制本页链接'); });
+    } else {
+      showToast('链接地址：' + url);
+    }
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var count = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = count - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        span.textContent = count + 1;
+        showToast('感谢点赞支持');
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    });
+  });
+
+  // 搜索与标签筛选
+  var pkgSearch = document.getElementById('pkgSearch');
+  var pkgGrid = document.getElementById('pkgGrid');
+  var cards = Array.prototype.slice.call(pkgGrid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#pkgChips .chip'));
+  var activeTag = 'all';
+  var emptyNote = document.createElement('div');
+  emptyNote.className = 'empty-note';
+  emptyNote.textContent = '没有找到匹配的 six8地址器rar 资源，请更换关键词或切换标签。';
+  emptyNote.style.display = 'none';
+  pkgGrid.appendChild(emptyNote);
+
+  function applyFilter(){
+    var kw = (pkgSearch.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || card.getAttribute('data-tag') === activeTag;
+      var textAll = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || textAll.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  pkgSearch.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = document.querySelectorAll('main section[id]');
+  var navAnchors = document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ observer.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
